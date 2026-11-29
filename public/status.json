@@ -1,7 +1,7 @@
 {
   "goguynet-matsumoto": {
     "status": "ok",
-    "checked_at": "2026-11-29T10:36:34+09:00",
+    "checked_at": "2026-11-29T18:27:36+09:00",
     "discovered": 30,
     "new": 0,
     "stored": 564,
@@ -9,11 +9,11 @@
     "pending_metadata": 0,
     "images_in_feed": 500,
     "verified_images_in_feed": 500,
-    "article_attempts": 0,
-    "article_successes": 0,
-    "image_checks": 6,
-    "image_successes": 6,
-    "http_requests": 10,
+    "article_attempts": 2,
+    "article_successes": 2,
+    "image_checks": 0,
+    "image_successes": 0,
+    "http_requests": 6,
     "pages": 3,
     "errors": [],
     "coverage": [
@@ -24,60 +24,63 @@
   },
   "weekly-ascii": {
     "status": "ok",
-    "checked_at": "2026-11-29T10:36:35+09:00",
-    "discovered": 1366,
-    "new": 1,
-    "stored": 4437,
+    "checked_at": "2026-11-29T18:27:36+09:00",
+    "discovered": 1395,
+    "new": 29,
+    "stored": 4466,
     "feed_items": 500,
     "pending_metadata": 0,
     "images_in_feed": 500,
     "verified_images_in_feed": 500,
     "article_attempts": 8,
     "article_successes": 8,
-    "image_checks": 14,
-    "image_successes": 14,
-    "http_requests": 27,
+    "image_checks": 33,
+    "image_successes": 33,
+    "http_requests": 46,
     "pages": 3,
     "errors": [],
     "coverage": [
       "rss + top + monthly archives"
     ],
-    "newest_publication": "2026-11-29T09:00:00+09:00",
-    "oldest_in_feed": "2026-11-18T17:55:00+09:00"
+    "newest_publication": "2026-11-29T18:00:00+09:00",
+    "oldest_in_feed": "2026-11-19T09:40:00+09:00"
   },
   "ina-dani": {
-    "status": "ok",
-    "checked_at": "2026-11-29T10:36:35+09:00",
-    "discovered": 60,
+    "status": "failed",
+    "checked_at": "2026-11-29T18:27:36+09:00",
+    "discovered": 0,
     "new": 0,
     "stored": 759,
     "feed_items": 500,
     "pending_metadata": 0,
     "images_in_feed": 500,
     "verified_images_in_feed": 500,
-    "article_attempts": 8,
-    "article_successes": 8,
-    "image_checks": 1,
-    "image_successes": 1,
-    "http_requests": 12,
-    "pages": 2,
-    "errors": [],
-    "coverage": [
-      "known-frontier"
+    "article_attempts": 0,
+    "article_successes": 0,
+    "image_checks": 0,
+    "image_successes": 0,
+    "http_requests": 0,
+    "pages": 0,
+    "errors": [
+      {
+        "url": "https://ina-dani.net/topics/result",
+        "error": "HTTPSConnectionPool(host='ina-dani.net', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='ina-dani.net', port=443) at 0x7f471e81b6e0>, 'Connection to ina-dani.net timed out. (connect timeout=8)'))"
+      }
     ],
+    "coverage": [],
     "newest_publication": "2026-11-28T00:00:00+09:00",
     "oldest_in_feed": "2026-08-24T00:00:00+09:00"
   },
   "shinmai": {
     "status": "ok",
-    "checked_at": "2026-11-29T10:36:35+09:00",
-    "discovered": 909,
-    "new": 46,
-    "stored": 11034,
+    "checked_at": "2026-11-29T18:27:36+09:00",
+    "discovered": 780,
+    "new": 73,
+    "stored": 11107,
     "feed_items": 500,
     "pending_metadata": 7,
-    "images_in_feed": 343,
-    "verified_images_in_feed": 244,
+    "images_in_feed": 340,
+    "verified_images_in_feed": 245,
     "article_attempts": 90,
     "article_successes": 90,
     "image_checks": 35,
@@ -88,7 +91,7 @@
     "coverage": [
       "public SSR listings + rolling sitemap; sitemap lastmod is NOT publication date"
     ],
-    "newest_publication": "2026-11-29T10:24:06+09:00",
-    "oldest_in_feed": "2026-11-27T07:06:10+09:00"
+    "newest_publication": "2026-11-29T18:17:00+09:00",
+    "oldest_in_feed": "2026-11-27T13:45:00+09:00"
   }
 }
