@@ -1,7 +1,7 @@
 {
   "goguynet-matsumoto": {
     "status": "ok",
-    "checked_at": "2026-12-05T22:52:58+09:00",
+    "checked_at": "2026-12-06T06:51:43+09:00",
     "discovered": 30,
     "new": 0,
     "stored": 568,
@@ -9,11 +9,11 @@
     "pending_metadata": 0,
     "images_in_feed": 500,
     "verified_images_in_feed": 500,
-    "article_attempts": 8,
-    "article_successes": 8,
+    "article_attempts": 0,
+    "article_successes": 0,
     "image_checks": 35,
     "image_successes": 35,
-    "http_requests": 47,
+    "http_requests": 39,
     "pages": 3,
     "errors": [],
     "coverage": [
@@ -24,14 +24,14 @@
   },
   "weekly-ascii": {
     "status": "ok",
-    "checked_at": "2026-12-05T22:52:58+09:00",
+    "checked_at": "2026-12-06T06:51:43+09:00",
     "discovered": 316,
-    "new": 27,
+    "new": 0,
     "stored": 4865,
     "feed_items": 500,
     "pending_metadata": 0,
     "images_in_feed": 500,
-    "verified_images_in_feed": 465,
+    "verified_images_in_feed": 500,
     "article_attempts": 8,
     "article_successes": 8,
     "image_checks": 35,
@@ -47,19 +47,19 @@
   },
   "ina-dani": {
     "status": "ok",
-    "checked_at": "2026-12-05T22:52:58+09:00",
+    "checked_at": "2026-12-06T06:51:43+09:00",
     "discovered": 60,
-    "new": 5,
+    "new": 0,
     "stored": 806,
     "feed_items": 500,
     "pending_metadata": 0,
     "images_in_feed": 500,
     "verified_images_in_feed": 500,
-    "article_attempts": 9,
-    "article_successes": 9,
+    "article_attempts": 8,
+    "article_successes": 8,
     "image_checks": 35,
     "image_successes": 35,
-    "http_requests": 47,
+    "http_requests": 46,
     "pages": 2,
     "errors": [],
     "coverage": [
@@ -70,14 +70,14 @@
   },
   "shinmai": {
     "status": "ok",
-    "checked_at": "2026-12-05T22:52:58+09:00",
-    "discovered": 825,
-    "new": 91,
-    "stored": 12762,
+    "checked_at": "2026-12-06T06:51:43+09:00",
+    "discovered": 810,
+    "new": 34,
+    "stored": 12796,
     "feed_items": 500,
-    "pending_metadata": 347,
-    "images_in_feed": 379,
-    "verified_images_in_feed": 182,
+    "pending_metadata": 290,
+    "images_in_feed": 369,
+    "verified_images_in_feed": 210,
     "article_attempts": 90,
     "article_successes": 90,
     "image_checks": 35,
@@ -88,7 +88,7 @@
     "coverage": [
       "public SSR listings + rolling sitemap; sitemap lastmod is NOT publication date"
     ],
-    "newest_publication": "2026-12-05T22:35:52+09:00",
-    "oldest_in_feed": "2026-12-03T19:59:00+09:00"
+    "newest_publication": "2026-12-06T06:36:46+09:00",
+    "oldest_in_feed": "2026-12-03T22:37:00+09:00"
   }
 }
