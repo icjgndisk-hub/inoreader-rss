@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-18T04:27:03+09:00",
+  "generated_at": "2026-12-18T08:05:06+09:00",
   "sites": {
     "goguynet-matsumoto": {
       "status": "ok",
-      "checked_at": "2026-12-18T04:25:19+09:00",
+      "checked_at": "2026-12-18T08:03:20+09:00",
       "discovered": 30,
       "new": 0,
       "stored": 580,
@@ -11,11 +11,11 @@
       "pending_metadata": 0,
       "images_in_feed": 500,
       "verified_images_in_feed": 500,
-      "article_attempts": 0,
-      "article_successes": 0,
-      "image_checks": 35,
-      "image_successes": 35,
-      "http_requests": 39,
+      "article_attempts": 8,
+      "article_successes": 8,
+      "image_checks": 10,
+      "image_successes": 10,
+      "http_requests": 22,
       "pages": 3,
       "errors": [],
       "coverage": [
@@ -26,30 +26,30 @@
     },
     "weekly-ascii": {
       "status": "ok",
-      "checked_at": "2026-12-18T04:25:19+09:00",
-      "discovered": 1079,
-      "new": 2,
-      "stored": 5629,
+      "checked_at": "2026-12-18T08:03:20+09:00",
+      "discovered": 1082,
+      "new": 3,
+      "stored": 5632,
       "feed_items": 500,
       "pending_metadata": 0,
       "images_in_feed": 500,
       "verified_images_in_feed": 500,
       "article_attempts": 8,
       "article_successes": 8,
-      "image_checks": 35,
-      "image_successes": 35,
-      "http_requests": 48,
+      "image_checks": 21,
+      "image_successes": 21,
+      "http_requests": 34,
       "pages": 3,
       "errors": [],
       "coverage": [
         "rss + top + monthly archives"
       ],
-      "newest_publication": "2026-12-18T00:01:00+09:00",
-      "oldest_in_feed": "2026-12-10T07:00:00+09:00"
+      "newest_publication": "2026-12-18T07:00:00+09:00",
+      "oldest_in_feed": "2026-12-10T10:00:00+09:00"
     },
     "ina-dani": {
       "status": "ok",
-      "checked_at": "2026-12-18T04:25:19+09:00",
+      "checked_at": "2026-12-18T08:03:20+09:00",
       "discovered": 60,
       "new": 0,
       "stored": 878,
@@ -59,9 +59,9 @@
       "verified_images_in_feed": 500,
       "article_attempts": 8,
       "article_successes": 8,
-      "image_checks": 35,
-      "image_successes": 35,
-      "http_requests": 46,
+      "image_checks": 10,
+      "image_successes": 10,
+      "http_requests": 21,
       "pages": 2,
       "errors": [],
       "coverage": [
@@ -72,14 +72,14 @@
     },
     "shinmai": {
       "status": "ok",
-      "checked_at": "2026-12-18T04:25:19+09:00",
-      "discovered": 894,
-      "new": 16,
-      "stored": 15829,
+      "checked_at": "2026-12-18T08:03:20+09:00",
+      "discovered": 926,
+      "new": 42,
+      "stored": 15871,
       "feed_items": 500,
-      "pending_metadata": 488,
-      "images_in_feed": 378,
-      "verified_images_in_feed": 210,
+      "pending_metadata": 456,
+      "images_in_feed": 371,
+      "verified_images_in_feed": 245,
       "article_attempts": 90,
       "article_successes": 90,
       "image_checks": 35,
@@ -90,8 +90,8 @@
       "coverage": [
         "public SSR listings + rolling sitemap; sitemap lastmod is NOT publication date"
       ],
-      "newest_publication": "2026-12-18T04:00:04+09:00",
-      "oldest_in_feed": "2026-12-16T10:33:33+09:00"
+      "newest_publication": "2026-12-18T07:55:00+09:00",
+      "oldest_in_feed": "2026-12-16T14:15:04+09:00"
     }
   }
 }
