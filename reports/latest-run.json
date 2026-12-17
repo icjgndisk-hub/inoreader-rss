@@ -1,58 +1,12 @@
 {
-  "generated_at": "2026-12-17T10:25:52+09:00",
+  "generated_at": "2026-12-17T16:46:30+09:00",
   "sites": {
     "goguynet-matsumoto": {
       "status": "ok",
-      "checked_at": "2026-12-17T10:23:49+09:00",
+      "checked_at": "2026-12-17T16:44:52+09:00",
       "discovered": 30,
-      "new": 0,
-      "stored": 579,
-      "feed_items": 500,
-      "pending_metadata": 0,
-      "images_in_feed": 500,
-      "verified_images_in_feed": 500,
-      "article_attempts": 0,
-      "article_successes": 0,
-      "image_checks": 35,
-      "image_successes": 35,
-      "http_requests": 39,
-      "pages": 3,
-      "errors": [],
-      "coverage": [
-        "known-frontier"
-      ],
-      "newest_publication": "2026-12-16T12:30:00+09:00",
-      "oldest_in_feed": "2024-11-25T07:54:00+09:00"
-    },
-    "weekly-ascii": {
-      "status": "ok",
-      "checked_at": "2026-12-17T10:23:50+09:00",
-      "discovered": 1014,
-      "new": 8,
-      "stored": 5564,
-      "feed_items": 500,
-      "pending_metadata": 0,
-      "images_in_feed": 500,
-      "verified_images_in_feed": 477,
-      "article_attempts": 8,
-      "article_successes": 8,
-      "image_checks": 35,
-      "image_successes": 35,
-      "http_requests": 48,
-      "pages": 3,
-      "errors": [],
-      "coverage": [
-        "rss + top + monthly archives"
-      ],
-      "newest_publication": "2026-12-17T10:00:00+09:00",
-      "oldest_in_feed": "2026-12-09T10:00:00+09:00"
-    },
-    "ina-dani": {
-      "status": "partial",
-      "checked_at": "2026-12-17T10:23:49+09:00",
-      "discovered": 60,
-      "new": 0,
-      "stored": 870,
+      "new": 1,
+      "stored": 580,
       "feed_items": 500,
       "pending_metadata": 0,
       "images_in_feed": 500,
@@ -62,13 +16,54 @@
       "image_checks": 35,
       "image_successes": 35,
       "http_requests": 47,
-      "pages": 2,
-      "errors": [
-        {
-          "url": "https://ina-dani.net/uploads/topic/image/69667/6b0552c9b3108.JPG",
-          "error": "image: 404 Client Error: Not Found for url: https://ina-dani.net/uploads/topic/image/69667/6b0552c9b3108.JPG"
-        }
+      "pages": 3,
+      "errors": [],
+      "coverage": [
+        "known-frontier"
       ],
+      "newest_publication": "2026-12-17T15:30:00+09:00",
+      "oldest_in_feed": "2024-11-26T07:54:00+09:00"
+    },
+    "weekly-ascii": {
+      "status": "ok",
+      "checked_at": "2026-12-17T16:44:52+09:00",
+      "discovered": 1058,
+      "new": 44,
+      "stored": 5608,
+      "feed_items": 500,
+      "pending_metadata": 0,
+      "images_in_feed": 500,
+      "verified_images_in_feed": 468,
+      "article_attempts": 20,
+      "article_successes": 20,
+      "image_checks": 35,
+      "image_successes": 35,
+      "http_requests": 60,
+      "pages": 3,
+      "errors": [],
+      "coverage": [
+        "rss + top + monthly archives"
+      ],
+      "newest_publication": "2026-12-17T16:30:00+09:00",
+      "oldest_in_feed": "2026-12-09T19:00:00+09:00"
+    },
+    "ina-dani": {
+      "status": "ok",
+      "checked_at": "2026-12-17T16:44:52+09:00",
+      "discovered": 60,
+      "new": 0,
+      "stored": 870,
+      "feed_items": 500,
+      "pending_metadata": 0,
+      "images_in_feed": 500,
+      "verified_images_in_feed": 500,
+      "article_attempts": 9,
+      "article_successes": 9,
+      "image_checks": 35,
+      "image_successes": 35,
+      "http_requests": 47,
+      "pages": 2,
+      "errors": [],
       "coverage": [
         "known-frontier"
       ],
@@ -77,14 +72,14 @@
     },
     "shinmai": {
       "status": "ok",
-      "checked_at": "2026-12-17T10:23:50+09:00",
-      "discovered": 881,
-      "new": 67,
-      "stored": 15616,
+      "checked_at": "2026-12-17T16:44:52+09:00",
+      "discovered": 899,
+      "new": 79,
+      "stored": 15695,
       "feed_items": 500,
-      "pending_metadata": 579,
-      "images_in_feed": 376,
-      "verified_images_in_feed": 170,
+      "pending_metadata": 552,
+      "images_in_feed": 363,
+      "verified_images_in_feed": 175,
       "article_attempts": 90,
       "article_successes": 90,
       "image_checks": 35,
@@ -95,8 +90,8 @@
       "coverage": [
         "public SSR listings + rolling sitemap; sitemap lastmod is NOT publication date"
       ],
-      "newest_publication": "2026-12-17T10:20:13+09:00",
-      "oldest_in_feed": "2026-12-15T09:28:38+09:00"
+      "newest_publication": "2026-12-17T16:40:20+09:00",
+      "oldest_in_feed": "2026-12-15T19:15:00+09:00"
     }
   }
 }
