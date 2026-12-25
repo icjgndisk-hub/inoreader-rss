@@ -1,83 +1,202 @@
 {
   "goguynet-matsumoto": {
     "status": "ok",
-    "checked_at": "2026-12-25T10:56:15+09:00",
+    "checked_at": "2026-12-25T17:55:31+09:00",
     "discovered": 30,
-    "new": 0,
-    "stored": 586,
+    "new": 1,
+    "stored": 587,
     "feed_items": 500,
     "pending_metadata": 0,
     "images_in_feed": 500,
     "verified_images_in_feed": 500,
-    "article_attempts": 7,
-    "article_successes": 7,
-    "image_checks": 5,
-    "image_successes": 5,
-    "http_requests": 16,
+    "article_attempts": 1,
+    "article_successes": 1,
+    "image_checks": 35,
+    "image_successes": 35,
+    "http_requests": 40,
     "pages": 3,
     "errors": [],
     "coverage": [
       "known-frontier"
     ],
-    "newest_publication": "2026-12-24T12:30:00+09:00",
-    "oldest_in_feed": "2024-12-02T07:54:00+09:00"
+    "newest_publication": "2026-12-25T12:30:00+09:00",
+    "oldest_in_feed": "2024-12-06T07:54:00+09:00"
   },
   "weekly-ascii": {
     "status": "ok",
-    "checked_at": "2026-12-25T10:56:15+09:00",
-    "discovered": 1485,
-    "new": 19,
-    "stored": 6035,
+    "checked_at": "2026-12-25T17:55:31+09:00",
+    "discovered": 1509,
+    "new": 24,
+    "stored": 6059,
     "feed_items": 500,
     "pending_metadata": 0,
     "images_in_feed": 500,
     "verified_images_in_feed": 500,
     "article_attempts": 8,
     "article_successes": 8,
-    "image_checks": 25,
-    "image_successes": 25,
-    "http_requests": 38,
+    "image_checks": 35,
+    "image_successes": 35,
+    "http_requests": 48,
     "pages": 3,
     "errors": [],
     "coverage": [
       "rss + top + monthly archives"
     ],
-    "newest_publication": "2026-12-25T10:45:00+09:00",
-    "oldest_in_feed": "2026-12-16T17:30:00+09:00"
+    "newest_publication": "2026-12-25T17:00:00+09:00",
+    "oldest_in_feed": "2026-12-17T09:00:00+09:00"
   },
   "ina-dani": {
-    "status": "ok",
-    "checked_at": "2026-12-25T10:56:15+09:00",
-    "discovered": 60,
+    "status": "failed",
+    "checked_at": "2026-12-25T17:55:31+09:00",
+    "discovered": 0,
     "new": 0,
     "stored": 913,
     "feed_items": 500,
     "pending_metadata": 0,
-    "images_in_feed": 500,
-    "verified_images_in_feed": 500,
-    "article_attempts": 8,
-    "article_successes": 8,
-    "image_checks": 11,
-    "image_successes": 11,
-    "http_requests": 22,
-    "pages": 2,
-    "errors": [],
-    "coverage": [
-      "known-frontier"
+    "images_in_feed": 470,
+    "verified_images_in_feed": 470,
+    "article_attempts": 0,
+    "article_successes": 0,
+    "image_checks": 35,
+    "image_successes": 5,
+    "http_requests": 37,
+    "pages": 0,
+    "errors": [
+      {
+        "url": "https://ina-dani.net/uploads/topic/image/69777/6b1b357566597.JPG",
+        "error": "image: 403 Client Error: Forbidden for url: https://ina-dani.net/uploads/topic/image/69777/6b1b357566597.JPG"
+      },
+      {
+        "url": "https://ina-dani.net/uploads/topic/image/69733/6b1139ac10764.JPG",
+        "error": "image: 403 Client Error: Forbidden for url: https://ina-dani.net/uploads/topic/image/69733/6b1139ac10764.JPG"
+      },
+      {
+        "url": "https://ina-dani.net/uploads/topic/image/69732/6b1136be8278a.JPG",
+        "error": "image: 403 Client Error: Forbidden for url: https://ina-dani.net/uploads/topic/image/69732/6b1136be8278a.JPG"
+      },
+      {
+        "url": "https://ina-dani.net/uploads/topic/image/69731/6b1133b7795da.JPG",
+        "error": "image: 403 Client Error: Forbidden for url: https://ina-dani.net/uploads/topic/image/69731/6b1133b7795da.JPG"
+      },
+      {
+        "url": "https://ina-dani.net/uploads/topic/image/69730/6b11329b1252e.JPG",
+        "error": "image: 403 Client Error: Forbidden for url: https://ina-dani.net/uploads/topic/image/69730/6b11329b1252e.JPG"
+      },
+      {
+        "url": "https://ina-dani.net/uploads/topic/image/69729/6b112acb9a63b.JPG",
+        "error": "image: 403 Client Error: Forbidden for url: https://ina-dani.net/uploads/topic/image/69729/6b112acb9a63b.JPG"
+      },
+      {
+        "url": "https://ina-dani.net/uploads/topic/image/69728/6b11246d30bcd.JPG",
+        "error": "image: 403 Client Error: Forbidden for url: https://ina-dani.net/uploads/topic/image/69728/6b11246d30bcd.JPG"
+      },
+      {
+        "url": "https://ina-dani.net/uploads/topic/image/69727/6b1124612a5e4.JPG",
+        "error": "image: 403 Client Error: Forbidden for url: https://ina-dani.net/uploads/topic/image/69727/6b1124612a5e4.JPG"
+      },
+      {
+        "url": "https://ina-dani.net/uploads/topic/image/69726/6b101866f2915.JPG",
+        "error": "image: 403 Client Error: Forbidden for url: https://ina-dani.net/uploads/topic/image/69726/6b101866f2915.JPG"
+      },
+      {
+        "url": "https://ina-dani.net/uploads/topic/image/69724/6b1016a418ce5.JPG",
+        "error": "image: 403 Client Error: Forbidden for url: https://ina-dani.net/uploads/topic/image/69724/6b1016a418ce5.JPG"
+      },
+      {
+        "url": "https://ina-dani.net/uploads/topic/image/69723/6b0fe67902b1f.JPG",
+        "error": "image: 403 Client Error: Forbidden for url: https://ina-dani.net/uploads/topic/image/69723/6b0fe67902b1f.JPG"
+      },
+      {
+        "url": "https://ina-dani.net/uploads/topic/image/69722/6b0fe61569153.JPG",
+        "error": "image: 403 Client Error: Forbidden for url: https://ina-dani.net/uploads/topic/image/69722/6b0fe61569153.JPG"
+      },
+      {
+        "url": "https://ina-dani.net/uploads/topic/image/69721/6b0fe5c820ade.JPG",
+        "error": "image: 403 Client Error: Forbidden for url: https://ina-dani.net/uploads/topic/image/69721/6b0fe5c820ade.JPG"
+      },
+      {
+        "url": "https://ina-dani.net/uploads/topic/image/69689/6b07fd002350b.JPG",
+        "error": "image: 403 Client Error: Forbidden for url: https://ina-dani.net/uploads/topic/image/69689/6b07fd002350b.JPG"
+      },
+      {
+        "url": "https://ina-dani.net/uploads/topic/image/69688/6b07fccf8f999.JPG",
+        "error": "image: 403 Client Error: Forbidden for url: https://ina-dani.net/uploads/topic/image/69688/6b07fccf8f999.JPG"
+      },
+      {
+        "url": "https://ina-dani.net/uploads/topic/image/69687/6b07fcae62c78.JPG",
+        "error": "image: 403 Client Error: Forbidden for url: https://ina-dani.net/uploads/topic/image/69687/6b07fcae62c78.JPG"
+      },
+      {
+        "url": "https://ina-dani.net/uploads/topic/image/69686/6b07fc65068e4.JPG",
+        "error": "image: 403 Client Error: Forbidden for url: https://ina-dani.net/uploads/topic/image/69686/6b07fc65068e4.JPG"
+      },
+      {
+        "url": "https://ina-dani.net/uploads/topic/image/69685/6b07fc55c350a.JPG",
+        "error": "image: 403 Client Error: Forbidden for url: https://ina-dani.net/uploads/topic/image/69685/6b07fc55c350a.JPG"
+      },
+      {
+        "url": "https://ina-dani.net/uploads/topic/image/69684/6b07fbfc08acf.JPG",
+        "error": "image: 403 Client Error: Forbidden for url: https://ina-dani.net/uploads/topic/image/69684/6b07fbfc08acf.JPG"
+      },
+      {
+        "url": "https://ina-dani.net/uploads/topic/image/69683/6b07fbec2907a.JPG",
+        "error": "image: 403 Client Error: Forbidden for url: https://ina-dani.net/uploads/topic/image/69683/6b07fbec2907a.JPG"
+      },
+      {
+        "url": "https://ina-dani.net/uploads/topic/image/69682/6b07fb095966b.JPG",
+        "error": "image: 403 Client Error: Forbidden for url: https://ina-dani.net/uploads/topic/image/69682/6b07fb095966b.JPG"
+      },
+      {
+        "url": "https://ina-dani.net/uploads/topic/image/69677/6b07f5f117eb5.JPG",
+        "error": "image: 403 Client Error: Forbidden for url: https://ina-dani.net/uploads/topic/image/69677/6b07f5f117eb5.JPG"
+      },
+      {
+        "url": "https://ina-dani.net/uploads/topic/image/69681/6b07f9d16a68d.JPG",
+        "error": "image: 403 Client Error: Forbidden for url: https://ina-dani.net/uploads/topic/image/69681/6b07f9d16a68d.JPG"
+      },
+      {
+        "url": "https://ina-dani.net/uploads/topic/image/69680/6b07f94041e48.JPG",
+        "error": "image: 403 Client Error: Forbidden for url: https://ina-dani.net/uploads/topic/image/69680/6b07f94041e48.JPG"
+      },
+      {
+        "url": "https://ina-dani.net/uploads/topic/image/69679/6b07f7842e985.JPG",
+        "error": "image: 403 Client Error: Forbidden for url: https://ina-dani.net/uploads/topic/image/69679/6b07f7842e985.JPG"
+      },
+      {
+        "url": "https://ina-dani.net/uploads/topic/image/69675/6b06a51e09d2e.JPG",
+        "error": "image: 403 Client Error: Forbidden for url: https://ina-dani.net/uploads/topic/image/69675/6b06a51e09d2e.JPG"
+      },
+      {
+        "url": "https://ina-dani.net/uploads/topic/image/69641/6afd6cea8a9d3.JPG",
+        "error": "image: 403 Client Error: Forbidden for url: https://ina-dani.net/uploads/topic/image/69641/6afd6cea8a9d3.JPG"
+      },
+      {
+        "url": "https://ina-dani.net/uploads/topic/image/69640/6afd6ce817c62.JPG",
+        "error": "image: 403 Client Error: Forbidden for url: https://ina-dani.net/uploads/topic/image/69640/6afd6ce817c62.JPG"
+      },
+      {
+        "url": "https://ina-dani.net/uploads/topic/image/69639/6afd6c8444eab.JPG",
+        "error": "image: 403 Client Error: Forbidden for url: https://ina-dani.net/uploads/topic/image/69639/6afd6c8444eab.JPG"
+      },
+      {
+        "url": "https://ina-dani.net/uploads/topic/image/69638/6afd6b8b83ef7.JPG",
+        "error": "image: 403 Client Error: Forbidden for url: https://ina-dani.net/uploads/topic/image/69638/6afd6b8b83ef7.JPG"
+      }
     ],
+    "coverage": [],
     "newest_publication": "2026-12-24T00:00:00+09:00",
     "oldest_in_feed": "2026-09-24T00:00:00+09:00"
   },
   "shinmai": {
     "status": "ok",
-    "checked_at": "2026-12-25T10:56:15+09:00",
-    "discovered": 923,
-    "new": 57,
-    "stored": 17636,
+    "checked_at": "2026-12-25T17:55:31+09:00",
+    "discovered": 966,
+    "new": 125,
+    "stored": 17761,
     "feed_items": 500,
-    "pending_metadata": 271,
-    "images_in_feed": 383,
-    "verified_images_in_feed": 280,
+    "pending_metadata": 304,
+    "images_in_feed": 377,
+    "verified_images_in_feed": 248,
     "article_attempts": 90,
     "article_successes": 90,
     "image_checks": 35,
@@ -88,7 +207,7 @@
     "coverage": [
       "public SSR listings + rolling sitemap; sitemap lastmod is NOT publication date"
     ],
-    "newest_publication": "2026-12-25T10:50:13+09:00",
-    "oldest_in_feed": "2026-12-23T16:27:00+09:00"
+    "newest_publication": "2026-12-25T17:49:22+09:00",
+    "oldest_in_feed": "2026-12-23T20:15:52+09:00"
   }
 }
