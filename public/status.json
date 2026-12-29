@@ -1,19 +1,19 @@
 {
   "goguynet-matsumoto": {
     "status": "ok",
-    "checked_at": "2026-12-29T18:49:33+09:00",
+    "checked_at": "2026-12-30T02:38:02+09:00",
     "discovered": 30,
-    "new": 1,
+    "new": 0,
     "stored": 591,
     "feed_items": 500,
     "pending_metadata": 0,
     "images_in_feed": 500,
     "verified_images_in_feed": 500,
-    "article_attempts": 6,
-    "article_successes": 6,
-    "image_checks": 1,
-    "image_successes": 1,
-    "http_requests": 11,
+    "article_attempts": 2,
+    "article_successes": 2,
+    "image_checks": 35,
+    "image_successes": 35,
+    "http_requests": 41,
     "pages": 3,
     "errors": [],
     "coverage": [
@@ -24,10 +24,10 @@
   },
   "weekly-ascii": {
     "status": "ok",
-    "checked_at": "2026-12-29T18:49:34+09:00",
-    "discovered": 1658,
-    "new": 15,
-    "stored": 6208,
+    "checked_at": "2026-12-30T02:38:02+09:00",
+    "discovered": 1670,
+    "new": 12,
+    "stored": 6220,
     "feed_items": 500,
     "pending_metadata": 0,
     "images_in_feed": 500,
@@ -42,161 +42,42 @@
     "coverage": [
       "rss + top + monthly archives"
     ],
-    "newest_publication": "2026-12-29T18:00:00+09:00",
-    "oldest_in_feed": "2026-12-18T19:00:00+09:00"
+    "newest_publication": "2026-12-29T22:15:00+09:00",
+    "oldest_in_feed": "2026-12-18T21:00:00+09:00"
   },
   "ina-dani": {
-    "status": "failed",
-    "checked_at": "2026-12-29T18:49:34+09:00",
-    "discovered": 0,
+    "status": "ok",
+    "checked_at": "2026-12-30T02:38:02+09:00",
+    "discovered": 60,
     "new": 0,
     "stored": 941,
     "feed_items": 500,
     "pending_metadata": 0,
-    "images_in_feed": 465,
-    "verified_images_in_feed": 465,
-    "article_attempts": 0,
-    "article_successes": 0,
+    "images_in_feed": 468,
+    "verified_images_in_feed": 468,
+    "article_attempts": 43,
+    "article_successes": 43,
     "image_checks": 35,
-    "image_successes": 0,
-    "http_requests": 0,
-    "pages": 0,
-    "errors": [
-      {
-        "url": "https://ina-dani.net/uploads/topic/image/69615/6af6da82698ab.JPG",
-        "error": "image: HTTPSConnectionPool(host='ina-dani.net', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='ina-dani.net', port=443) at 0x7fccfd515ac0>, 'Connection to ina-dani.net timed out. (connect timeout=8)'))"
-      },
-      {
-        "url": "https://ina-dani.net/uploads/topic/image/69614/6af6d9a902e77.JPG",
-        "error": "image: HTTPSConnectionPool(host='ina-dani.net', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='ina-dani.net', port=443) at 0x7fccfd517b30>, 'Connection to ina-dani.net timed out. (connect timeout=8)'))"
-      },
-      {
-        "url": "https://ina-dani.net/uploads/topic/image/69613/6af6e19c0c9be.JPG",
-        "error": "image: HTTPSConnectionPool(host='ina-dani.net', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='ina-dani.net', port=443) at 0x7fcd16083d40>, 'Connection to ina-dani.net timed out. (connect timeout=8)'))"
-      },
-      {
-        "url": "https://ina-dani.net/uploads/topic/image/69612/6af6e51b24f28.JPG",
-        "error": "image: HTTPSConnectionPool(host='ina-dani.net', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='ina-dani.net', port=443) at 0x7fccfd517b30>, 'Connection to ina-dani.net timed out. (connect timeout=8)'))"
-      },
-      {
-        "url": "https://ina-dani.net/uploads/topic/image/69611/6af6e1ae61331.JPG",
-        "error": "image: HTTPSConnectionPool(host='ina-dani.net', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='ina-dani.net', port=443) at 0x7fccfd515bb0>, 'Connection to ina-dani.net timed out. (connect timeout=8)'))"
-      },
-      {
-        "url": "https://ina-dani.net/uploads/topic/image/69610/6af599fd75252.JPG",
-        "error": "image: HTTPSConnectionPool(host='ina-dani.net', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='ina-dani.net', port=443) at 0x7fccfd517a70>, 'Connection to ina-dani.net timed out. (connect timeout=8)'))"
-      },
-      {
-        "url": "https://ina-dani.net/uploads/topic/image/69609/6af59294b6d39.JPG",
-        "error": "image: HTTPSConnectionPool(host='ina-dani.net', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='ina-dani.net', port=443) at 0x7fccfd5154f0>, 'Connection to ina-dani.net timed out. (connect timeout=8)'))"
-      },
-      {
-        "url": "https://ina-dani.net/uploads/topic/image/69608/6af592631279e.JPG",
-        "error": "image: HTTPSConnectionPool(host='ina-dani.net', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='ina-dani.net', port=443) at 0x7fcd16080560>, 'Connection to ina-dani.net timed out. (connect timeout=8)'))"
-      },
-      {
-        "url": "https://ina-dani.net/uploads/topic/image/69607/6af591b409b8a.jpg",
-        "error": "image: HTTPSConnectionPool(host='ina-dani.net', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='ina-dani.net', port=443) at 0x7fccfd5155e0>, 'Connection to ina-dani.net timed out. (connect timeout=8)'))"
-      },
-      {
-        "url": "https://ina-dani.net/uploads/topic/image/69606/6af58244b2337.JPG",
-        "error": "image: HTTPSConnectionPool(host='ina-dani.net', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='ina-dani.net', port=443) at 0x7fccfd514b60>, 'Connection to ina-dani.net timed out. (connect timeout=8)'))"
-      },
-      {
-        "url": "https://ina-dani.net/uploads/topic/image/69605/6af591b8b2eff.JPG",
-        "error": "image: HTTPSConnectionPool(host='ina-dani.net', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='ina-dani.net', port=443) at 0x7fccfd5168a0>, 'Connection to ina-dani.net timed out. (connect timeout=8)'))"
-      },
-      {
-        "url": "https://ina-dani.net/uploads/topic/image/69604/6af591cdb4a02.JPG",
-        "error": "image: HTTPSConnectionPool(host='ina-dani.net', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='ina-dani.net', port=443) at 0x7fccfd514f80>, 'Connection to ina-dani.net timed out. (connect timeout=8)'))"
-      },
-      {
-        "url": "https://ina-dani.net/uploads/topic/image/69603/6af436cce99ad.jpg",
-        "error": "image: HTTPSConnectionPool(host='ina-dani.net', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='ina-dani.net', port=443) at 0x7fcd1603be30>, 'Connection to ina-dani.net timed out. (connect timeout=8)'))"
-      },
-      {
-        "url": "https://ina-dani.net/uploads/topic/image/69602/6af435ea8b41f.JPG",
-        "error": "image: HTTPSConnectionPool(host='ina-dani.net', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='ina-dani.net', port=443) at 0x7fccfd517950>, 'Connection to ina-dani.net timed out. (connect timeout=8)'))"
-      },
-      {
-        "url": "https://ina-dani.net/uploads/topic/image/69601/6af43226b5e58.JPG",
-        "error": "image: HTTPSConnectionPool(host='ina-dani.net', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='ina-dani.net', port=443) at 0x7fccfd5143b0>, 'Connection to ina-dani.net timed out. (connect timeout=8)'))"
-      },
-      {
-        "url": "https://ina-dani.net/uploads/topic/image/69600/6af43218992fb.JPG",
-        "error": "image: HTTPSConnectionPool(host='ina-dani.net', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='ina-dani.net', port=443) at 0x7fccfd35d4f0>, 'Connection to ina-dani.net timed out. (connect timeout=8)'))"
-      },
-      {
-        "url": "https://ina-dani.net/uploads/topic/image/69599/6af431c7d0e39.JPG",
-        "error": "image: run-time-budget-exceeded; deferred to next run"
-      },
-      {
-        "url": "https://ina-dani.net/uploads/topic/image/69598/6af43177ded66.jpg",
-        "error": "image: run-time-budget-exceeded; deferred to next run"
-      },
-      {
-        "url": "https://ina-dani.net/uploads/topic/image/69597/6af431221c5c0.JPG",
-        "error": "image: run-time-budget-exceeded; deferred to next run"
-      },
-      {
-        "url": "https://ina-dani.net/uploads/topic/image/69584/6af4f75688a60.JPG",
-        "error": "image: run-time-budget-exceeded; deferred to next run"
-      },
-      {
-        "url": "https://ina-dani.net/uploads/topic/image/69581/6af036b1e53db.JPG",
-        "error": "image: run-time-budget-exceeded; deferred to next run"
-      },
-      {
-        "url": "https://ina-dani.net/uploads/topic/image/69580/6af0364b3f23b.JPG",
-        "error": "image: run-time-budget-exceeded; deferred to next run"
-      },
-      {
-        "url": "https://ina-dani.net/uploads/topic/image/69579/6af035e6dc229.JPG",
-        "error": "image: run-time-budget-exceeded; deferred to next run"
-      },
-      {
-        "url": "https://ina-dani.net/uploads/topic/image/69578/6aeee9fe28606.JPG",
-        "error": "image: run-time-budget-exceeded; deferred to next run"
-      },
-      {
-        "url": "https://ina-dani.net/uploads/topic/image/69577/6aeee96ed5eb6.JPG",
-        "error": "image: run-time-budget-exceeded; deferred to next run"
-      },
-      {
-        "url": "https://ina-dani.net/uploads/topic/image/69576/6aeee8e87106e.JPG",
-        "error": "image: run-time-budget-exceeded; deferred to next run"
-      },
-      {
-        "url": "https://ina-dani.net/uploads/topic/image/69575/6aeee7b7148cb.JPG",
-        "error": "image: run-time-budget-exceeded; deferred to next run"
-      },
-      {
-        "url": "https://ina-dani.net/uploads/topic/image/69574/6aeee60d519b6.JPG",
-        "error": "image: run-time-budget-exceeded; deferred to next run"
-      },
-      {
-        "url": "https://ina-dani.net/uploads/topic/image/69573/6aedbe1d8946e.jpg",
-        "error": "image: run-time-budget-exceeded; deferred to next run"
-      },
-      {
-        "url": "https://ina-dani.net/uploads/topic/image/69572/6aeda45d286c7.JPG",
-        "error": "image: run-time-budget-exceeded; deferred to next run"
-      }
+    "image_successes": 35,
+    "http_requests": 81,
+    "pages": 2,
+    "errors": [],
+    "coverage": [
+      "known-frontier"
     ],
-    "coverage": [],
     "newest_publication": "2026-12-28T00:00:00+09:00",
     "oldest_in_feed": "2026-09-30T00:00:00+09:00"
   },
   "shinmai": {
     "status": "ok",
-    "checked_at": "2026-12-29T18:49:34+09:00",
-    "discovered": 550,
-    "new": 59,
-    "stored": 18502,
+    "checked_at": "2026-12-30T02:38:02+09:00",
+    "discovered": 532,
+    "new": 36,
+    "stored": 18538,
     "feed_items": 500,
     "pending_metadata": 271,
     "images_in_feed": 366,
-    "verified_images_in_feed": 294,
+    "verified_images_in_feed": 310,
     "article_attempts": 90,
     "article_successes": 90,
     "image_checks": 35,
@@ -207,7 +88,7 @@
     "coverage": [
       "public SSR listings + rolling sitemap; sitemap lastmod is NOT publication date"
     ],
-    "newest_publication": "2026-12-29T18:34:00+09:00",
-    "oldest_in_feed": "2026-12-26T19:20:06+09:00"
+    "newest_publication": "2026-12-30T01:00:01+09:00",
+    "oldest_in_feed": "2026-12-27T05:00:00+09:00"
   }
 }
