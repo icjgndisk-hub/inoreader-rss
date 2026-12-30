@@ -1,7 +1,7 @@
 {
   "goguynet-matsumoto": {
     "status": "ok",
-    "checked_at": "2026-12-30T07:53:10+09:00",
+    "checked_at": "2026-12-30T12:28:09+09:00",
     "discovered": 30,
     "new": 0,
     "stored": 591,
@@ -9,11 +9,11 @@
     "pending_metadata": 0,
     "images_in_feed": 500,
     "verified_images_in_feed": 500,
-    "article_attempts": 0,
-    "article_successes": 0,
-    "image_checks": 0,
-    "image_successes": 0,
-    "http_requests": 4,
+    "article_attempts": 8,
+    "article_successes": 8,
+    "image_checks": 35,
+    "image_successes": 35,
+    "http_requests": 47,
     "pages": 3,
     "errors": [],
     "coverage": [
@@ -24,74 +24,80 @@
   },
   "weekly-ascii": {
     "status": "ok",
-    "checked_at": "2026-12-30T07:53:10+09:00",
-    "discovered": 1671,
-    "new": 1,
-    "stored": 6221,
+    "checked_at": "2026-12-30T12:28:10+09:00",
+    "discovered": 1681,
+    "new": 10,
+    "stored": 6231,
     "feed_items": 500,
     "pending_metadata": 0,
     "images_in_feed": 500,
     "verified_images_in_feed": 500,
     "article_attempts": 8,
     "article_successes": 8,
-    "image_checks": 32,
-    "image_successes": 32,
-    "http_requests": 45,
+    "image_checks": 21,
+    "image_successes": 21,
+    "http_requests": 34,
     "pages": 3,
     "errors": [],
     "coverage": [
       "rss + top + monthly archives"
     ],
-    "newest_publication": "2026-12-30T07:30:00+09:00",
-    "oldest_in_feed": "2026-12-18T21:30:00+09:00"
+    "newest_publication": "2026-12-30T12:00:00+09:00",
+    "oldest_in_feed": "2026-12-19T15:30:00+09:00"
   },
   "ina-dani": {
-    "status": "failed",
-    "checked_at": "2026-12-30T07:53:10+09:00",
-    "discovered": 0,
+    "status": "ok",
+    "checked_at": "2026-12-30T12:28:09+09:00",
+    "discovered": 60,
     "new": 0,
     "stored": 941,
     "feed_items": 500,
     "pending_metadata": 0,
-    "images_in_feed": 494,
-    "verified_images_in_feed": 494,
-    "article_attempts": 0,
-    "article_successes": 0,
+    "images_in_feed": 500,
+    "verified_images_in_feed": 500,
+    "article_attempts": 9,
+    "article_successes": 9,
     "image_checks": 35,
     "image_successes": 35,
-    "http_requests": 39,
-    "pages": 0,
-    "errors": [
-      {
-        "url": "https://ina-dani.net/topics/result",
-        "error": "500 Server Error: Internal Server Error for url: https://ina-dani.net/topics/result"
-      }
+    "http_requests": 47,
+    "pages": 2,
+    "errors": [],
+    "coverage": [
+      "known-frontier"
     ],
-    "coverage": [],
     "newest_publication": "2026-12-28T00:00:00+09:00",
     "oldest_in_feed": "2026-09-30T00:00:00+09:00"
   },
   "shinmai": {
-    "status": "ok",
-    "checked_at": "2026-12-30T07:53:10+09:00",
-    "discovered": 554,
-    "new": 27,
-    "stored": 18565,
+    "status": "partial",
+    "checked_at": "2026-12-30T12:28:10+09:00",
+    "discovered": 563,
+    "new": 42,
+    "stored": 18607,
     "feed_items": 500,
     "pending_metadata": 271,
-    "images_in_feed": 358,
-    "verified_images_in_feed": 322,
+    "images_in_feed": 348,
+    "verified_images_in_feed": 321,
     "article_attempts": 90,
     "article_successes": 90,
     "image_checks": 35,
-    "image_successes": 35,
-    "http_requests": 131,
+    "image_successes": 34,
+    "http_requests": 132,
     "pages": 4,
-    "errors": [],
+    "errors": [
+      {
+        "url": "https://image.shinmai.co.jp/web-image/20261228/gfkn2026122801001167_M.jpg",
+        "error": "image: 403 Client Error: Forbidden for url: https://image.shinmai.co.jp/web-image/20261228/gfkn2026122801001167_M.jpg"
+      },
+      {
+        "url": "https://image.shinmai.co.jp/web-image/20261228/gfkn2026122801001167_S.jpg",
+        "error": "image: 403 Client Error: Forbidden for url: https://image.shinmai.co.jp/web-image/20261228/gfkn2026122801001167_S.jpg"
+      }
+    ],
     "coverage": [
       "public SSR listings + rolling sitemap; sitemap lastmod is NOT publication date"
     ],
-    "newest_publication": "2026-12-30T07:29:09+09:00",
-    "oldest_in_feed": "2026-12-27T09:50:51+09:00"
+    "newest_publication": "2026-12-30T12:25:04+09:00",
+    "oldest_in_feed": "2026-12-27T16:32:31+09:00"
   }
 }
